@@ -273,3 +273,11 @@ El sistema modela una estructura de datos relacional para la administración de 
 
 
 * Un estudiante puede realizar varios intentos de evaluación a lo largo de su aprendizaje.
+
+
+
+
+
+
+<img width="960" height="1280" alt="9" src="https://github.com/user-attachments/assets/296caeb2-d4e2-44c6-8f4b-233d7fcc8979" />
+
